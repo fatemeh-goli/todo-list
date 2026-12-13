@@ -7,7 +7,7 @@
 
 body {
      min-height: 100vh;
-    background-image: url("./image/background-lap\ tap.png");
+    background-image: url("./background-lap\ tap.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -149,7 +149,7 @@ body {
 @media screen and (max-width: 480px) {
     body {
         min-height: 100vh;
-        background-image: url("./image/background-phone.png");
+        background-image: url("./background-phone.png");
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
