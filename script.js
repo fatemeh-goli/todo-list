@@ -24,7 +24,7 @@ function addList() {
     taskItem.append(taskText);
     taskItem.append(buttonDelete);
     buttonDelete.append(imageDelete);
-    imageDelete.setAttribute('src',"./icons/trash.svg") 
+    imageDelete.setAttribute('src',"./trash.svg") 
     buttonDelete.setAttribute('class',"button-delete-icon")
     imageDelete.setAttribute('class','image-delete-icon')
     let inputValue = todoListInput.value;
